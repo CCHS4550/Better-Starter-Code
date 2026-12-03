@@ -23,4 +23,25 @@ public final class Constants {
     public static final int BLdeviceID = 999;
     public static final int BRdeviceID = 999;
   }
+
+  public static class IntakeConstants {
+    public static final int INTAKE_BACK = 12;
+    public static final boolean INTAKE_BACK_REVERSED = false;
+
+    public static final int INTAKE_FRONT = 9;
+    public static final boolean INTAKE_FRONT_REVERSED = false;
+  }
+
+  public static class IndexerConstants {
+    public static final int INDEXER = 13;
+    public static final boolean INDEXER_REVERSED = false;
+  }
+
+  public static class ShooterConstants {
+    public static final int SHOOTER_TOP = 16;
+    public static final boolean SHOOTER_TOP_REVERSED = true;
+
+    public static final int SHOOTER_BOTTOM = 15;
+    public static final boolean SHOOTER_BOTTOM_REVERSED = false;
+  }
 }
