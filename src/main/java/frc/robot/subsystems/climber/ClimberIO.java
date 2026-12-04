@@ -2,6 +2,7 @@ package frc.robot.subsystems.climber;
 
 public interface ClimberIO {
 
+    @AutoLog
     public class ClimberIOInputs{
 
     }

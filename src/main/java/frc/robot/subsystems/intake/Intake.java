@@ -62,7 +62,7 @@ public class Intake extends SubsystemBase {
 
     public void periodic(){
         io.updateInputs(inputs);
-        systemState = handleStateTransitions;
+        systemState = handleStateTransitions();
         applyStates();
     }
 }

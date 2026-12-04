@@ -23,4 +23,16 @@ public final class Constants {
     public static final int BLdeviceID = 999;
     public static final int BRdeviceID = 999;
   }
+
+  public static class ClimberConstants{
+
+  }
+
+  public static class IntakeConstants{
+
+  }
+
+  public static class IndexerConstants{
+    
+  }
 }
