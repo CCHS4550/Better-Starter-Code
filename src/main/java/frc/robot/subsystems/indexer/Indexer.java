@@ -5,8 +5,8 @@ import org.littletonrobotics.junction.AutoLogOutput;
 import edu.wpi.first.wpilibj2.command.SubsystemBase;
 
 public class Indexer extends SubsystemBase {
-    public IndexerIO io;
-    private IndexerIOInputsAutoLogged indexerInputs = new IndexerIOInputsAutoLogged();
+    public final IndexerIO io;
+    private IndexerIOInputsAutoLogged inputs = new IndexerIOInputsAutoLogged();
 
     public Indexer(IndexerIO io){
         this.io = io;
@@ -44,7 +44,7 @@ public class Indexer extends SubsystemBase {
             io.setVoltage(0);
             break;
             case RUNNING:
-            io.setVoltage(1); //change later
+            io.setVoltage(1);
             break;
             default:
             io.setVoltage(0);
@@ -57,7 +57,7 @@ public class Indexer extends SubsystemBase {
     }
 
     public void periodic(){
-        io.updateInputs(indexerInputs);
+        io.updateInputs(inputs);
         systemState = handleStateTransitions();
         applyStates();
     }
